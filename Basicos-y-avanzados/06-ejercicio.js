@@ -28,11 +28,12 @@ for (let i = 0; i < numeros.length; i++) {
   let modulo = numero % 2;
 
   if (modulo === 0) {
+    console.log("El numero " + numero + " es par")
     moduloCero++
   }
 }
 
-console.log(moduloCero)
+console.log("Hay " + moduloCero + " números pares")
 
 console.log("---------------")
 

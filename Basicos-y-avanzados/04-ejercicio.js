@@ -23,7 +23,7 @@ console.log(aldeanos)
 
 //4.5 - Cambia a "Narciso" por "Canela" haciendo uso de un método de array.
 
-aldeanos.splice(1, 1, "Canela")
+aldeanos.splice(4, 1, "Canela")
 console.log(aldeanos)
 
 //4.6 - Imprime por consola el último elemento de este array sin atacar a la posición explicitamente

@@ -13,9 +13,9 @@ const names = [
 ];
 function nameFinder(nameList, nombre) {
   // Completar
-  for (const item of nameList) {
-    if (item.toLowerCase() === nombre.toLowerCase()) {
-      return true;
+  for (let i = 0; i < nameList.length; i++) {
+    if (nameList[i].toLowerCase() === nombre.toLowerCase()) {
+      return [true, i];
     }
   }
   return false;
