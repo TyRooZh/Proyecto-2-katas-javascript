@@ -32,7 +32,8 @@ console.log("---------------")
 
 const p = 10;
 const j = 5;
-const o = p + j;
+let o = p;
+o += j;
 console.log(o)
 
 
@@ -40,5 +41,6 @@ console.log("---------------")
 
 const c = 10;
 const m = 5;
-const i = c * m;
+let i = c;
+i *= m
 console.log(i)
